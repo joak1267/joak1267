@@ -14,7 +14,7 @@ Técnico en Programación (**E.T. N.° 35 "Ing. Eduardo Latzina"**) e ingresante
 | :--- | :--- | :--- | :--- |
 | **eVidensTalk** | `React 19` · `Electron` · `TypeScript` · `Supabase` · `SQLite FTS5` | Software de escritorio y web para preservación, búsqueda full-text y transcripción local de chats con IA. | [Demo Web](https://evidenstalk.vercel.app/) · [Repo](https://github.com/joak1267/evidenstalk-enterprise) |
 | **Aaron In Rio** | `Next.js` · `PHP` · `MySQL` · `Tailwind CSS` | Plataforma turística en producción para gestión de reservas, alojamientos y tours en Río de Janeiro. | [Sitio en Vivo](https://aaroninrio.com/) |
-| **BJ Beauty Gestión** | `Next.js` · `TypeScript` · `Tailwind CSS` | Sistema de gestión de inventario, actualización de precios y generación automática de catálogos en PDF. | [App en Vivo](https://bjbeauty-gestion.vercel.app/) · [Repo](https://github.com/joak1267/bjbeauty-gestion) |
+| **BJ Beauty Gestión** | `Python` · `SQLite` · `HTML/CSS` | Sistema de gestión de inventario, actualización de precios y generación automática de catálogos en PDF. | [App en Vivo](https://bjbeauty-gestion.vercel.app/) |
 | **Scrap Web System** | `Electron` · `React` · `Node.js` · `Python` · `Playwright` | Herramienta de escritorio para prospección y extracción automatizada de leads con exportación a Excel. | [Repo](https://github.com/joak1267/Scrap-Web-System) |
 
 ---
