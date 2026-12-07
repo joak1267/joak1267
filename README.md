@@ -4,7 +4,7 @@
 
 Técnico en Programación (**E.T. N.° 35 "Ing. Eduardo Latzina"**) e ingresante a **Ingeniería en Sistemas de Información (UTN FRBA)**. Desarrollo software orientado a producción abarcando **Full Stack Web**, **Ciberseguridad Defensiva (AppSec)**, **IA Aplicada** e **Ingeniería de Sistemas / Bajo Nivel**.
 
-[Portafolio](https://portafolio-joa-tech.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/joaquin-gil-apesteguia-ignacio-a963a737a/) · [Email](mailto:joaquin.apesteguia.tech@gmail.com)
+[Portafolio](https://portafolio-joa-tech.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/joaquin-gil-apesteguia/) · [Email](mailto:joaquin.apesteguia.tech@gmail.com)
 
 ---
 
